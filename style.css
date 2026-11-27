@@ -43,21 +43,54 @@ main p{
 main .degree{
   position:relative;
   left:300px;
-  top:-70px;
+  top: -88px;
   font-size: 40px;
 
 }
 main .degree-icon{
-  font-size: 25px;
+  font-size: 20px;
   position: relative;
   top: -13px;
   left: -6px;;
+}
+main .degree-emoji{
+  width: 88px;
+  
 }
 footer p{
   color: #292d32;
 }
 footer a{
+  color: #f65282
+}
+.weather-forecast{
+  display: flex;
+  justify-content: space-around;
+  
+  
+
+}
+.forecast-date{
+  text-align: center;
+  color: #292d32;
+  font-size: 16px;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+.forecast-icon{
+ width: 88px;
+  height:88px;
+  text-align: center;
+  margin: 0 auto;
+}
+.forecast-temperatures{
+  text-align: center;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+.forecast-temperature{
+  padding: 0 10px;
   color: #f65282;
 }
-
 
